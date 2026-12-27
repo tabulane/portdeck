@@ -46,12 +46,12 @@
       "properties": {
         "portdeck.purchaseUrl": {
           "type": "string",
-          "default": "",
+          "default": "https://tabulane.gumroad.com/l/portdeck-pro",
           "description": "URL of the Gumroad product page. Set this before publishing."
         },
         "portdeck.gumroadProductId": {
           "type": "string",
-          "default": "",
+          "default": "J7RE6MUNEQ20zCQzTLjuLw==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
         }
       }

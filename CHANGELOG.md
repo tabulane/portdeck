@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Refresh the extension icon with a refined supersampled design.
+
 ## 1.0.0
 
 - List listening ports with owning processes and kill them (free, Windows/macOS/Linux)

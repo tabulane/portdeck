@@ -2,7 +2,7 @@
   "name": "portdeck",
   "displayName": "PortDeck - Port Manager & EADDRINUSE Killer",
   "description": "See listening ports and their processes, free busy ports, and detect your project's ports locally in VS Code. Pro unlocks project scans, bulk stop and profiles.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {

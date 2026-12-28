@@ -2,7 +2,7 @@
   "name": "portdeck",
   "displayName": "PortDeck - Port Manager & EADDRINUSE Killer",
   "description": "See listening ports and their processes, free busy ports, and detect your project's ports locally in VS Code. Pro unlocks project scans, bulk stop and profiles.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
@@ -16,11 +16,24 @@
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
-  "keywords": ["port", "process", "kill", "eaddrinuse", "localhost", "netstat", "lsof"],
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "port",
+    "process",
+    "kill",
+    "eaddrinuse",
+    "localhost",
+    "netstat",
+    "lsof"
+  ],
   "activationEvents": [],
   "main": "./dist/extension.js",
-  "galleryBanner": { "color": "#1E2433", "theme": "dark" },
+  "galleryBanner": {
+    "color": "#1E2433",
+    "theme": "dark"
+  },
   "scripts": {
     "vscode:prepublish": "npm run bundle",
     "compile": "tsc -p ./",
@@ -32,14 +45,38 @@
   },
   "contributes": {
     "commands": [
-      { "command": "portdeck.showPorts", "title": "PortDeck: Show Listening Ports" },
-      { "command": "portdeck.killPort", "title": "PortDeck: Kill Process on Port..." },
-      { "command": "portdeck.scanProject", "title": "PortDeck: Scan Project Ports (Pro)" },
-      { "command": "portdeck.saveProfile", "title": "PortDeck: Save Current Project Ports as Profile (Pro)" },
-      { "command": "portdeck.openPurchasePage", "title": "PortDeck: Buy Pro License" },
-      { "command": "portdeck.activateLicense", "title": "PortDeck: Activate License Key" },
-      { "command": "portdeck.deactivateLicense", "title": "PortDeck: Deactivate License Key" },
-      { "command": "portdeck.showLicenseStatus", "title": "PortDeck: Show License Status" }
+      {
+        "command": "portdeck.showPorts",
+        "title": "PortDeck: Show Listening Ports"
+      },
+      {
+        "command": "portdeck.killPort",
+        "title": "PortDeck: Kill Process on Port..."
+      },
+      {
+        "command": "portdeck.scanProject",
+        "title": "PortDeck: Scan Project Ports (Pro)"
+      },
+      {
+        "command": "portdeck.saveProfile",
+        "title": "PortDeck: Save Current Project Ports as Profile (Pro)"
+      },
+      {
+        "command": "portdeck.openPurchasePage",
+        "title": "PortDeck: Buy Pro License"
+      },
+      {
+        "command": "portdeck.activateLicense",
+        "title": "PortDeck: Activate License Key"
+      },
+      {
+        "command": "portdeck.deactivateLicense",
+        "title": "PortDeck: Deactivate License Key"
+      },
+      {
+        "command": "portdeck.showLicenseStatus",
+        "title": "PortDeck: Show License Status"
+      }
     ],
     "configuration": {
       "title": "PortDeck",
@@ -53,6 +90,11 @@
           "type": "string",
           "default": "J7RE6MUNEQ20zCQzTLjuLw==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
+        },
+        "portdeck.allAccessProductId": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
     }
